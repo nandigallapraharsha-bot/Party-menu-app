@@ -1,0 +1,114 @@
+
+[  {
+    "id": 1,
+    "name": "Paneer Tikka",
+    "category": "Starter",
+    "type": "Veg",
+    "description": "Spicy grilled paneer cubes",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "200g"
+      },
+      {
+        "name": "Yogurt",
+        "quantity": "50g"
+      },
+      {
+        "name": "Spices",
+        "quantity": "20g"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Chicken Wings",
+    "category": "Starter",
+    "type": "Non-Veg",
+    "description": "Crispy spicy chicken wings",
+    "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "quantity": "500g"
+      },
+      {
+        "name": "Sauce",
+        "quantity": "100ml"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Veg Biryani",
+    "category": "Main Course",
+    "type": "Veg",
+    "description": "Aromatic rice with vegetables",
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": "300g"
+      },
+      {
+        "name": "Vegetables",
+        "quantity": "200g"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Butter Chicken",
+    "category": "Main Course",
+    "type": "Non-Veg",
+    "description": "Creamy chicken curry",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "quantity": "500g"
+      },
+      {
+        "name": "Butter",
+        "quantity": "100g"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Ice Cream",
+    "category": "Dessert",
+    "type": "Veg",
+    "description": "Vanilla flavored ice cream",
+    "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb",
+    "ingredients": [
+      {
+        "name": "Milk",
+        "quantity": "250ml"
+      },
+      {
+        "name": "Sugar",
+        "quantity": "50g"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "French Fries",
+    "category": "Sides",
+    "type": "Veg",
+    "description": "Crispy potato fries",
+    "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f",
+    "ingredients": [
+      {
+        "name": "Potato",
+        "quantity": "300g"
+      },
+      {
+        "name": "Oil",
+        "quantity": "100ml"
+      }
+    ]
+  }
+]
